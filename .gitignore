@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Ignorer un dossier entier (ne pas oublier le / à la fin)
+mes_notes/
