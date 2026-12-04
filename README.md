@@ -1,15 +1,15 @@
-# Do deep neural networks learn low-frequency components first? (*)
+# Les réseaux de neurones apprennent-ils d’abord les basses fréquences ? (*)
 
 ## Structure du dépôt
 
 ```
 low_frequencies_hddl/
-├── 📁 results/     # figures, métriques, logs
-├── 📁 notebooks/     # exploration et visualisations
-└── 📁 code/
-    ├── 📄 main.py    # point d'entrée (entraînement / éval)
-    └── 📁 models/    # architectures des réseaux
-        └── ...
+├── 📁 notebooks/     # contenu
+    ├── 📄 I-Justifications_theoriques.ipynb
+    ├── 📄 II-1-étude_cas_simple.ipynb
+    ├── 📄 II-2-étude_cas_pinn.ipynb
+└── 📁 sources/
+├── 📄 I-Executive_summary.pdf
 
 ```
 ## Trame de notre étude :
